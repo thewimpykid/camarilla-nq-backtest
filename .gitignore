@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+# large data files live in parent dir, not here
+*.csv
+*.parquet
+*.joblib
+# keep results PNGs but ignore any large binaries
+results/*.csv
+results/*.parquet
+results/*.joblib
